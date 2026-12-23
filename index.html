@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05080f">
+<title>Cloud Noël</title>
+<!-- Embedded subset of Z003 Medium Italic, URW Software. Font source and license are included in the ZIP. -->
+<style>
+@font-face{font-family:NoelScript;src:url(data:font/otf;base64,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ADMAOAA7AEEAQwBMAFAAUgBhAGcAawByAHYAeSAU////4f/W/9X/0//S/87/zf/I/8f/wP+9/7z/r/+u/63/q/+q/6ngDwABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADAAD/8gAA/6EAMgAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAKADAAPgAEREZMVAAaY3lybAAaZ3JlawAabGF0bgAaAAQAAAAA//8AAQAAAAFrZXJuAAgAAAABAAAAAQAEAAIAAAABAAgAAQA+AAQAAAAaAEgAkgDEANYA+AFCAXABqgHIAeoCHAI6AnACrgK4AsYDIAM6A0wDXgN8A9YEBAROBIQEvgACAAEACQAiAAAAEgACAAQAAwAGAAkAKwAKAAwADwA1ABAACwARAAgAEgAKABMACwAUAAkAFQAGABgACAAcAAgAHgAiAB//9AAg//YAIf/yACIABAAMAAL/5QAD/+gACP/wAAkACwAK//AACwADAA8AFQAQ/+4AFP/tABz/7QAeAAUAIv/nAAQACf/cABD//AAc//kAIgAJAAgACQADAAoABAAPAA8AEAAHABQABwAXAAQAHAAEACIABwASAAL/vwAD/8AACf/jAAr/6wALABYADP/gAA0AGwAOABYAD//tABD/4wAU/+gAFv/yABcABAAZ//QAHP/jAB//+wAh//cAIgALAAsACf/8AAoANwAL/+sADP/zAA3/8wAOAFUADwBtABD/2wAU/9sAHP/bACL//QAOAAn/6gAK/+gAD//4ABD/7QAS//EAFP/xABb/7wAX/+wAGf/xABz/7QAf/+AAIP/pACH/5QAi//EABwACAAwAAwAVABUADgAeABoAIAAIACEABQAiAA4ACAAC/+cAA//lAAgAHQAV//wAHv/3ACD//AAh//kAIv//AAwAAv/+AAMABgAIACQAEAACABIAAgAUAAIAFgADABj//QAZAAIAHgANAB//9gAiAAQABwACAAYAAwALABAAAQAVAAEAIP/7ACH/9gAiAAEADQADAAUACAAmABAABAAR//8AFQADABYABwAY//8AGQAGAB4ABgAf//cAIAABACH//AAiAAYADwAC//QAA//2AAgAIQAQ//0AE//9ABUAAQAWAAIAGP/9ABkAAwAc//0AHv/8AB//9QAg//0AIf/5ACIAAgACACAAAQAiAAcAAwAVAAkAIAAEACEAAQAWAAIAbQAD/90ACABtABD/3gAR/94AEv/eABP/2AAU/94AFQCYABb/5AAX//QAGP/rABn/5AAa//MAG//3ABz/2AAd//YAHv/iAB//6QAg/+sAIf/mACL/+gAGAAIACQADABIAFQAHACAAAgAh//4AIgAJAAQAFQAKACAACQAhAAUAIgAPAAQAFQADACD//wAh//wAIgAEAAcAAv/xAAP/8QAIACMAFQACAB//+wAgAAUAIgAHABYAAv/JAAP/zQAIABEAEP/uABH/8AAS//EAE//qABT/8wAV//AAFv/3ABcAEwAY//EAGf/4ABoAEgAbABQAHP/qAB0AFAAe/+0AHwAMACAABgAhAAMAIgAXAAsAAv/xAAP/9QAIABkAEP/0ABX/+AAY//QAHv/0AB//7AAg//QAIf/xACL/+wASAAMABQAIACUADwAVABAAAgASAAIAE///ABQABQAVAAMAFgAEABcACwAaAAoAGwAMABwAAgAdAA0AHgAKACAAAgAh//wAIgAPAA0AAv/lAAP/4QAIACAAEP/+ABL//gAU//4AFf/+ABcABwAZAAEAHP/7AB0ACAAe//sAIgALAA4AAv/jAAP/4QAIACMAEP/+ABL//gAUAAEAFQABABcACwAZAAQAHP/+AB0ACwAe//4AHwAEACIADgALAAL//AADAAEACAAtABAABwASAAcAFAAKABUACAAZAAoAGwAKABwABAAeAAYAAAABAAAACgAyADQABERGTFQAGmN5cmwAJGdyZWsAJGxhdG4AJAAEAAAAAP//AAAAAAAAAAAAAAAA) format('opentype');font-display:swap}
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden;background:#04070d}
+body{touch-action:manipulation;overscroll-behavior:none}
+canvas{position:fixed;inset:0;display:block;width:100%;height:100%}
+#start{position:fixed;inset:0;display:grid;place-items:center;border:0;background:transparent;color:#fff;cursor:pointer;transition:opacity 1.2s ease;outline:none;width:100%;height:100%;padding:24px}
+#start span{font-family:NoelScript,'Snell Roundhand','Apple Chancery',cursive;font-size:clamp(35px,5.6vw,82px);line-height:1.35;font-weight:400;letter-spacing:.008em;text-shadow:0 0 8px #dceaffaa,0 0 24px #d9e5ff77,0 0 60px #d4e7ff44;animation:breathe 3.3s ease-in-out infinite}
+#start.hidden{opacity:0;pointer-events:none}
+#start:focus-visible span{outline:1px solid #fff6;outline-offset:12px}
+#poem{position:fixed;left:60%;right:3%;top:50%;transform:translateY(-50%) perspective(900px) rotateY(-5deg);opacity:0;pointer-events:none;text-align:center;color:#fff8e9;font-family:NoelScript,'Snell Roundhand','Apple Chancery',cursive;font-size:clamp(24px,3.4vw,60px);line-height:1.36;letter-spacing:.005em;text-shadow:0 1px 0 #a9bddb,0 2px 2px #8297ac77,0 0 10px #fff9dfbd,0 0 28px #e0edff77,0 0 62px #cedfff38;will-change:opacity}
+#poem p{margin:0}
+#poem .credit{display:block;margin-top:1.1em;color:#dfe6f2;font:400 clamp(10px,.85vw,15px)/1.4 Georgia,serif;font-style:italic;letter-spacing:.035em;text-shadow:0 0 9px #c4dbff70}
+@media(max-aspect-ratio:6/5){#poem{left:5%;right:5%;top:auto;bottom:6%;transform:perspective(900px) rotateX(3deg);font-size:clamp(19px,4.2vw,48px);line-height:1.21}#poem .credit{margin-top:.7em;font-size:clamp(9px,2vw,13px)}}
+@media(max-height:380px){#poem{font-size:clamp(15px,3.3vw,27px)}#poem .credit{margin-top:.5em;font-size:9px}}
+@keyframes breathe{0%,100%{opacity:.76}50%{opacity:1}}
+</style>
+</head>
+<body>
+<canvas id="scene" aria-label="An animated glowing Christmas cloud tree"></canvas>
+<button id="start" type="button"><span>Please click the screen</span></button>
+<aside id="poem" aria-label="Excerpt from Christmastide by Christina Rossetti" aria-hidden="true">
+<p>Love came down at Christmas,</p>
+<p>Love all lovely, Love Divine;</p>
+<p>Love was born at Christmas,</p>
+<p>Star and Angels gave the sign.</p>
+<span class="credit">— Christina Rossetti, <i>Christmastide</i> (1893)</span>
+</aside>
+<script>
+"use strict";
+const canvas=document.querySelector("#scene"),ctx=canvas.getContext("2d",{alpha:false}),startBtn=document.querySelector("#start"),poem=document.querySelector("#poem");
+const TAU=Math.PI*2, clamp=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)), lerp=(a,b,t)=>a+(b-a)*t;
+const ease=(a,b,t)=>{let x=clamp((t-a)/(b-a));return x*x*(3-2*x)};
+const sq=x=>x*x,gauss=x=>Math.exp(-x*x);
+function random(seed){return ()=>{seed|=0;seed=seed+0x6D2B79F5|0;let v=Math.imul(seed^seed>>>15,1|seed);v=v+Math.imul(v^v>>>7,61|v)^v;return ((v^v>>>14)>>>0)/4294967296}}
+const rng=random(57281), rr=(a,b)=>lerp(a,b,rng()), pick=a=>a[Math.floor(rng()*a.length)];
+let w=0,h=0,dpr=1,scale=1,cx=0,ground=0,worldW=0,worldH=0;
+const ROTATION_START=16.8, CROWN_LAND=12.8; // Exactly four seconds after the crown settles.
+
+let playing=false,startedAt=0,manual=null,raf=0,hasFrame=false,lastFrame=-1000;
+// World units correspond to the original portrait composition, with responsive margins.
+function resize(){
+ dpr=Math.min(window.devicePixelRatio||1,2);
+ w=innerWidth;h=innerHeight;canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+ scale=Math.min(w/860,h/1190);cx=w*.5;ground=h*.858;
+ worldW=w/scale;worldH=h/scale;hasFrame=false;
+}
+window.addEventListener("resize",resize,{passive:true});resize();
+function layout(t){
+ const f=ease(ROTATION_START,ROTATION_START+2.8,t);
+ const wide=w/h>1.2;
+ const initial=Math.min(w/860,h/1190);
+ const final=wide?Math.min(w*.66/860,h/1190):Math.min(w/860,h/1460);
+ scale=lerp(initial,final,f);cx=w*lerp(.5,wide?.335:.5,f);ground=h*lerp(.858,wide?.858:.740,f);
+ worldW=w/scale;worldH=h/scale;
+ const a=ease(ROTATION_START+.15,ROTATION_START+2.5,t);
+ poem.style.opacity=a.toFixed(3);poem.setAttribute("aria-hidden",a<.02?"true":"false");
+}
+function begin(){if(playing)return;staticCloud=false;playing=true;manual=null;startedAt=performance.now();startBtn.classList.add("hidden");startBtn.blur()}
+startBtn.addEventListener("click",begin);
+window.addEventListener("keydown",e=>{if(e.key==="r"||e.key==="R"){playing=false;manual=null;startBtn.classList.remove("hidden");hasFrame=false;}if(e.key==="f"||e.key==="F"){if(document.fullscreenElement)document.exitFullscreen?.();else document.documentElement.requestFullscreen?.().catch(()=>{});}});
+const colors=[[235,158,181],[136,202,224],[255,216,159],[174,159,229],[160,219,191],[231,177,226],[207,221,250],[253,237,202]];
+const ivory=[255,246,226], warm=[255,218,155], icy=[172,221,255];
+const rgba=(c,a)=>`rgba(${c[0]},${c[1]},${c[2]},${clamp(a)})`;
+function sprite(size,paint){let c=document.createElement("canvas");c.width=c.height=size;paint(c.getContext("2d"),size);return c;}
+function glowSprite(c){
+ return sprite(128,(g,s)=>{let r=s/2;let v=g.createRadialGradient(r,r,0,r,r,r);
+ v.addColorStop(0,rgba(c,1));v.addColorStop(.12,rgba(c,.72));v.addColorStop(.34,rgba(c,.22));v.addColorStop(.68,rgba(c,.055));v.addColorStop(1,rgba(c,0));g.fillStyle=v;g.fillRect(0,0,s,s);});
+}
+const glowWarm=glowSprite(warm),glowWhite=glowSprite(ivory),glowIce=glowSprite(icy),glows=colors.map(glowSprite);
+function drawGlow(img,x,y,r,a=1){if(a<=.002||r<.2)return;ctx.globalAlpha=clamp(a);ctx.drawImage(img,x-r,y-r,r*2,r*2);ctx.globalAlpha=1}
+// Diffuse, pale fabric: create opaque cloud interiors and feather only the outer edge.
+// Two layers keep the silhouette opaque while allowing neighboring lobes to blend.
+const ballLayers=[10,9,8,7,5,4,1], radial=[216,177,145,113,80,45,0], sizes=[115,108,100,92,82,71,67], baseBalls=[];
+for(let m=0;m<ballLayers.length;m++)for(let j=0;j<ballLayers[m];j++){
+ let a=j*TAU/ballLayers[m]+m*2.34+rr(-.095,.095);
+ baseBalls.push({m,j,a,rad:radial[m]*rr(.94,1.06),r:sizes[m]*rr(.91,1.10),dy:rr(-8,8),birth:2.1+m*1.03+rr(0,.72),color:Math.floor(rr(1,6))});
+}
+const snow=Array.from({length:830},()=>({x:rng(),y:rng(),d:rng(),r:rr(.5,2.8),phase:rr(0,TAU),speed:rr(2,14)}));
+const skyStars=Array.from({length:115},()=>({x:rng(),y:rr(.012,.82),r:rr(1.8,9),phase:rr(0,TAU),speed:rr(.6,2),tilt:rr(0,TAU),tint:rng()<.7?0:1}));
+const fallBalls=Array.from({length:94},()=>({x:rng(),y:rng(),depth:rng(),phase:rr(0,TAU),speed:rr(9,35),hue:Math.floor(rng()*colors.length)}));
+const sparks=Array.from({length:188},(_,i)=>{
+ let a=rr(-Math.PI,Math.PI),end=i%3===0?-1:Math.floor(rr(0,6)),path=[];
+ for(let m=5;m>=Math.max(0,end);m--){a+=rr(-.75,.75);path.push({m,a});}
+ return {birth:12.9+i*.29+rr(0,.28),a,path,end,rate:rr(.63,.93),size:rr(16,40),phase:rr(0,TAU),rays:Math.floor(rr(5,11)),tint:i%4!==0?warm:icy};
+});
+const lens=Array.from({length:220},(_,i)=>({a:rr(0,TAU),rad:rr(350,960),y:rr(-925,135),r:i<60?rr(32,115):rr(6,35),ratio:rr(.48,1.07),phase:rr(0,TAU),hue:Math.floor(rng()*colors.length),hue2:Math.floor(rng()*colors.length),soft:rr(.20,.95),alpha:rr(.11,.58),tilt:rr(0,TAU)}));
+const bokehSprites=lens.map(p=>sprite(128,(g,s)=>{
+ let half=s/2;
+ function layer(c,x,y,r,a,sharp){let v=g.createRadialGradient(x,y,0,x,y,r);v.addColorStop(0,rgba(c,a));v.addColorStop(.39,rgba(c,a*.58));v.addColorStop(sharp? .74:.84,rgba(c,sharp?a*.30:a*.055));v.addColorStop(1,rgba(c,0));g.fillStyle=v;g.fillRect(0,0,s,s)}
+ layer(colors[p.hue],half,half,half*.93,.72,p.soft<.43);
+ layer(colors[p.hue2],half+Math.cos(p.tilt)*13,half+Math.sin(p.tilt)*13,half*.68,.47,false);
+ if(p.soft<.34)layer(ivory,half-8,half+2,half*.42,.49,true);
+}));
+function pos(x,y,z,rot){
+ let cs=Math.cos(rot),sn=Math.sin(rot),X=x*cs+z*sn,Z=z*cs-x*sn;
+ return {x:X,y:y+.116*Z,z:Z};
+}
+function setup(t,rot){
+ const balls=[];
+ let e=ease(.25,2.15,t),r=126*e;
+ if(r>0.05){let seed=pos(0,-r,111*ease(2.4,9.5,t),rot);balls.push({...seed,r,color:4});}
+ for(let b of baseBalls){
+  let f=ease(b.birth,b.birth+1.12,t);if(f<=0)continue;
+  let r=b.r*f, y=b.m===0?-r:-118-b.m*100+b.dy+60*(1-f);
+  let p=pos(b.rad*Math.sin(b.a)*f,y,b.rad*Math.cos(b.a)*f,rot);
+  balls.push({...p,r,color:b.color,m:b.m,a:b.a});
+ }
+ return balls.sort((a,b)=>a.z-b.z);
+}
+function bg(t){
+ ctx.setTransform(dpr,0,0,dpr,0,0);
+ ctx.globalCompositeOperation="source-over";ctx.globalAlpha=1;
+ ctx.fillStyle="#04070d";ctx.fillRect(0,0,w,h);
+ let lit=ease(1.4,10,t),g=ctx.createRadialGradient(cx,ground-h*.35,0,cx,ground-h*.35,Math.max(w*.64,h*.72));
+ g.addColorStop(0,rgba([13,23,41],.26+.46*lit));g.addColorStop(1,"rgba(3,6,11,0)");ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+ let floor=ctx.createLinearGradient(0,ground-h*.19,0,h);
+ floor.addColorStop(0,"rgba(8,12,20,0)");floor.addColorStop(.46,"rgba(12,18,28,.73)");floor.addColorStop(1,"rgba(6,9,15,.86)");ctx.fillStyle=floor;ctx.fillRect(0,ground-h*.19,w,h);
+ ctx.setTransform(dpr*scale,0,0,dpr*scale,cx*dpr,ground*dpr);
+ const fw=worldW/2,fh=worldH;
+ ctx.save();ctx.translate(0,3);ctx.scale(1,.24);
+ let g2=ctx.createRadialGradient(0,0,0,0,0,450);
+ let bright=ease(.35,2.2,t)*(.29+.71*lit);
+ g2.addColorStop(0,rgba([118,151,192],.32*bright));g2.addColorStop(.45,rgba([81,115,160],.23*bright));g2.addColorStop(1,"rgba(22,46,79,0)");
+ ctx.fillStyle=g2;ctx.fillRect(-450,-450,900,900);ctx.restore();
+ if(t>0){
+ ctx.save();ctx.translate(0,2);ctx.scale(1,.12);let radius=140+lit*220;
+ let d=ctx.createRadialGradient(0,0,0,0,0,radius);d.addColorStop(0,rgba([0,2,8],.53*ease(0,2,t)));d.addColorStop(1,"rgba(0,2,8,0)");ctx.fillStyle=d;ctx.fillRect(-radius,-radius,2*radius,2*radius);ctx.restore();
+ }
+}
+function snowField(t,front=false){
+ let f=ease(1.7,12,t);if(f<.002)return;
+ let fw=worldW/2,offset=(w/2-cx)/scale,top=-ground/scale,bottom=(h-ground)/scale,range=bottom-top;
+ for(let p of snow){
+  if((p.d>.83)!==front)continue;
+  let y=top+((p.y*range+t*(p.speed+.6*p.d*25))%range),x=offset+(p.x*2-1)*fw+Math.sin(t*.24+p.phase)*14;
+  let r=p.r*(.38+.7*p.d)*(front?1.45:1),a=f*(.13+.36*p.d)*(.64+.36*Math.sin(t*.7+p.phase))*ease(bottom,bottom-180,y);
+  if(front)drawGlow(glowIce,x,y,r*2.3,a*.48);
+  else{ctx.fillStyle=rgba([135,171,207],a);ctx.beginPath();ctx.arc(x,y,Math.max(.3,r),0,TAU);ctx.fill();}
+ }
+}
+const starSprites={};
+function getStarSprite(color,rays,variant){
+ let key=(color===icy?"i":"w")+rays+"-"+variant;if(starSprites[key])return starSprites[key];
+ return starSprites[key]=sprite(128,(g,s)=>{
+  let c=s/2,R=c*.97;
+  let halo=g.createRadialGradient(c,c,0,c,c,R);halo.addColorStop(0,rgba(color,.75));halo.addColorStop(.12,rgba(color,.28));halo.addColorStop(.39,rgba(color,.09));halo.addColorStop(1,rgba(color,0));g.fillStyle=halo;g.fillRect(0,0,s,s);
+  g.translate(c,c);let ray=g.createRadialGradient(0,0,0,0,0,R*.8);ray.addColorStop(0,rgba(ivory,1));ray.addColorStop(.22,rgba(color,.96));ray.addColorStop(.62,rgba(color,.31));ray.addColorStop(1,rgba(color,0));g.fillStyle=ray;
+  for(let k=0;k<rays;k++){let len=R*.79*(k%2===0?1:.67)*(.80+.20*Math.sin(k*7.9+variant*1.7));g.save();g.rotate(k*TAU/rays);g.beginPath();g.moveTo(0,-2.1);g.quadraticCurveTo(len*.30,-.75,len,0);g.quadraticCurveTo(len*.27,.75,0,2.1);g.fill();g.restore()}
+  let dot=g.createRadialGradient(0,0,0,0,0,6);dot.addColorStop(0,"#fff");dot.addColorStop(.6,"rgba(255,250,235,.8)");dot.addColorStop(1,"rgba(255,250,235,0)");g.fillStyle=dot;g.fillRect(-6,-6,12,12);
+ });
+}
+function glint(x,y,r,a,color,phase,rays=4){
+ if(a<.008||r<.2)return;
+ const c=getStarSprite(color,rays,Math.floor(Math.abs(phase)*3)%4),size=r*1.45;
+ ctx.save();ctx.translate(x,y);ctx.rotate(phase);ctx.globalAlpha=clamp(a);
+ ctx.drawImage(c,-size,-size,size*2,size*2);ctx.restore();
+}
+function sky(t){
+ let f=ease(3.5,14,t);let fw=worldW/2,offset=(w/2-cx)/scale,top=-ground/scale;
+ for(let p of skyStars){
+  let x=offset+(p.x*2-1)*fw,y=top+p.y*(worldH*.95),a=f*sq(.5+.5*Math.sin(t*p.speed+p.phase))*.74;
+  glint(x,y,p.r,a,p.tint?icy:warm,p.tilt,4);
+ }
+}
+// Local software-rendered, depth-weighted cloud surface. Small internal buffer keeps playback lightweight.
+const fieldScale=.52,fieldLeft=-365,fieldTop=-810,fieldWidth=730,fieldHeight=970;
+const fW=Math.ceil(fieldWidth*fieldScale),fH=Math.ceil(fieldHeight*fieldScale),fN=fW*fH;
+const field=document.createElement("canvas");field.width=fW;field.height=fH;
+const fc=field.getContext("2d"),pixels=fc.createImageData(fW,fH),pd=pixels.data;
+const dz=new Float32Array(fN),weights=new Float32Array(fN),cr=new Float32Array(fN),cg=new Float32Array(fN),cb=new Float32Array(fN),coverage=new Float32Array(fN);
+const expLUT=Float32Array.from({length:2048},(_,i)=>Math.exp(-i/46));
+function weight(x){return expLUT[Math.min(2047,Math.max(0,x|0))]}
+// GPU version of the same depth-weighted surface. Canvas software mode is the portable fallback.
+function makeCloudGPU(){
+ try{
+  const c=document.createElement("canvas");c.width=730;c.height=970;
+  const gl=c.getContext("webgl",{alpha:true,premultipliedAlpha:false,preserveDrawingBuffer:true,antialias:false});
+  if(!gl)return null;
+  function shader(type,src){let q=gl.createShader(type);gl.shaderSource(q,src);gl.compileShader(q);if(!gl.getShaderParameter(q,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(q));return q}
+  const vert=shader(gl.VERTEX_SHADER,`attribute vec2 a; void main(){gl_Position=vec4(a,0.,1.);}`);
+  const frag=shader(gl.FRAGMENT_SHADER,`precision highp float;
+  uniform vec4 balls[48];uniform int count;uniform float light;
+  void main(){
+   vec2 p=vec2(gl_FragCoord.x-365.,970.-gl_FragCoord.y-810.);
+   float depth=-1.e4;float total=0.;float alpha=0.;vec3 col=vec3(0.);
+   for(int i=0;i<48;i++){
+    if(i>=count)break;
+    vec4 b=balls[i];vec2 n=(p-b.xy)/b.w;
+    float a=1.-dot(n,n);float ca=clamp(a*b.w*.65+.5,0.,1.);
+    if(ca<=0.)continue;
+    float nz=sqrt(max(0.,a)),d=b.z+b.w*nz;
+    float shade=clamp(.11+.69*nz-.18*n.y-.1*n.x+.00053*b.z,0.,1.);
+    float warm=.30+.58*exp(-b.x*b.x/(215.*215.));
+    float blush=.12*exp(-b.x*b.x/(130.*130.))*(.6+.4*cos(b.y*.017));
+    vec3 color=mix(vec3(127.,153.,194.)+vec3(102.,79.,43.)*shade+vec3(30.,15.,-4.)*warm,vec3(251.,240.,219.),blush);
+    float edge=.002+pow(clamp(a/.48,0.,1.),1.4);
+    float old=total*exp(-max(0.,d-depth)/46.);
+    float nw=edge*exp(-max(0.,depth-d)/46.);
+    col=mix(col,color,nw/(old+nw+1.e-9));
+    total=old+nw;depth=max(depth,d);alpha=max(alpha,ca);
+   }
+   gl_FragColor=vec4(col*light/255.,alpha);
+  }`);
+  const prog=gl.createProgram();gl.attachShader(prog,vert);gl.attachShader(prog,frag);gl.linkProgram(prog);
+  if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog));
+  gl.useProgram(prog);let buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+  const a=gl.getAttribLocation(prog,"a");gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+  const uniforms={balls:gl.getUniformLocation(prog,"balls[0]"),count:gl.getUniformLocation(prog,"count"),light:gl.getUniformLocation(prog,"light")},data=new Float32Array(48*4);
+  return {canvas:c,render(balls,t){
+    if(gl.isContextLost())return false;
+    for(let i=0;i<balls.length;i++){let b=balls[i],j=i*4;data[j]=b.x;data[j+1]=b.y;data[j+2]=b.z;data[j+3]=b.r;}
+    gl.viewport(0,0,730,970);gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.uniform4fv(uniforms.balls,data);gl.uniform1i(uniforms.count,balls.length);gl.uniform1f(uniforms.light,1-.07*ease(11,22,t));gl.drawArrays(gl.TRIANGLE_STRIP,0,4);gl.flush();return true;
+  }};
+ }catch(e){console.warn("Cloud renderer: software fallback",e);return null}
+}
+const cloudGPU=makeCloudGPU();let staticCloud=false,cachedCloud=null;
+function drawClouds(balls,t){
+ let still=t>=14&&t<ROTATION_START;
+ if(still&&staticCloud){ctx.drawImage(cachedCloud,fieldLeft,fieldTop,fieldWidth,fieldHeight);return}
+ if(cloudGPU&&cloudGPU.render(balls,t)){staticCloud=still;cachedCloud=cloudGPU.canvas;ctx.drawImage(cloudGPU.canvas,fieldLeft,fieldTop,fieldWidth,fieldHeight);return;}
+ staticCloud=still;
+
+ dz.fill(-10000);weights.fill(0);coverage.fill(0);
+ for(const b of balls){
+  let r=b.r*fieldScale;if(r<.6)continue;
+  let x=(b.x-fieldLeft)*fieldScale,y=(b.y-fieldTop)*fieldScale;
+  let x0=Math.max(0,Math.floor(x-r-1)),x1=Math.min(fW-1,Math.ceil(x+r+1)),y0=Math.max(0,Math.floor(y-r-1)),y1=Math.min(fH-1,Math.ceil(y+r+1));
+  let inv=1/r,warmth=.30+.58*gauss(b.x/215),blush=.12*gauss(b.x/130)*(.6+.4*Math.cos(b.y*.017));
+  for(let j=y0;j<=y1;j++){
+   let ny=(j-y)*inv,ay=1-ny*ny;
+   for(let i=x0;i<=x1;i++){
+    let nx=(i-x)*inv,a=ay-nx*nx,alpha=clamp(a*r*.65+.5);
+    if(alpha<=0)continue;
+    const k=j*fW+i,nz=Math.sqrt(Math.max(0,a)),dep=b.z+b.r*nz;
+    let shade=clamp(.11+.69*nz-.18*ny-.1*nx+.00053*b.z);
+    let r0=lerp(127+102*shade+30*warmth,251,blush),g0=lerp(153+79*shade+15*warmth,240,blush),b0=lerp(194+43*shade-4*warmth,219,blush);
+    let edge=.002+clamp(a/.48)*Math.sqrt(clamp(a/.48));
+    coverage[k]=Math.max(coverage[k],alpha);
+    if(weights[k]===0){cr[k]=r0;cg[k]=g0;cb[k]=b0;weights[k]=edge;dz[k]=dep;continue}
+    let old=weights[k]*weight(dep-dz[k]),nw=edge*weight(dz[k]-dep),mix=nw/(old+nw+1e-9);
+    cr[k]+=mix*(r0-cr[k]);cg[k]+=mix*(g0-cg[k]);cb[k]+=mix*(b0-cb[k]);weights[k]=old+nw;dz[k]=Math.max(dz[k],dep);
+   }
+  }
+ }
+ let light=1-.07*ease(11,22,t);
+ for(let i=0,q=0;i<fN;i++,q+=4){
+  if(coverage[i]<=0){pd[q+3]=0;continue}
+  pd[q]=cr[i]*light;pd[q+1]=cg[i]*light;pd[q+2]=cb[i]*light;pd[q+3]=coverage[i]*255;
+ }
+ fc.putImageData(pixels,0,0);cachedCloud=field;ctx.drawImage(field,fieldLeft,fieldTop,fieldWidth,fieldHeight);
+}
+function surface(a,m,rot){
+ let best=null,dist=Infinity;
+ for(let b of baseBalls){if(b.m!==m)continue;let d=Math.abs(Math.atan2(Math.sin(b.a-a),Math.cos(b.a-a)));if(d<dist){best=b;dist=d}}
+ let p=pos(best.rad*Math.sin(best.a)+best.r*.64*Math.sin(a),-118-m*100-(best.r*.55)+best.dy,best.rad*Math.cos(best.a)+best.r*.64*Math.cos(a),rot);
+ if(m===0)p.y=-best.r*1.57+ .116*p.z;
+ return p;
+}
+function findDepth(balls,x,y){
+ let z=-1e5;
+ for(let b of balls){let q=1-sq((x-b.x)/b.r)-sq((y-b.y)/b.r);if(q>0)z=Math.max(z,b.z+b.r*Math.sqrt(q))}
+ return z;
+}
+function makePath(p,rot){
+ let path=[pos(180*Math.sin(p.a),-ground/scale-110,180*Math.cos(p.a),rot)];
+ for(let x of p.path)path.push(surface(x.a,x.m,rot));
+ if(p.end<0){let a=p.path[p.path.length-1].a;for(let j=0;j<4;j++)path.push(pos((340+j*43)*Math.sin(a),0,(340+j*43)*Math.cos(a),rot));}
+ return path;
+}
+function onPath(path,v,phase){
+ v=clamp(v,0,path.length-1.00001);let i=Math.floor(v),f=v-i,a=path[i],b=path[i+1];
+ let jump=i===0?0:i>=7?90*Math.pow(.44,i-7):45+37*Math.sin(phase+i*2);
+ return {x:lerp(a.x,b.x,f),y:lerp(a.y,b.y,f)-4*jump*f*(1-f),z:lerp(a.z,b.z,f)};
+}
+function starSparks(t,rot,balls){
+ for(let p of sparks){
+  if(t<p.birth)continue;
+  let path=makePath(p,rot),age=(t-p.birth)/p.rate,end=path.length-1;
+  if(p.end<0&&age>end+1.2){let elapsed=t-p.birth;if(elapsed>66)age=(elapsed%66)/p.rate;}
+  if(age>end+1.2&&p.end<0)continue;
+  let point=age<end?onPath(path,age,p.phase):path[end];
+  let z=point.z+50,dep=findDepth(balls,point.x,point.y);
+  if(dep>z+65)continue;
+  if(age<end+.32){
+   let prev=null;
+   for(let k=0;k<22;k++){
+    let f=k/21,v=age-.62*(1-f),q=onPath(path,v,p.phase);
+    if(v<0||findDepth(balls,q.x,q.y)>q.z+50){prev=null;continue}
+    if(prev){ctx.strokeStyle=rgba(p.tint,.32*sq(f));ctx.lineWidth=.4+1.2*f;ctx.lineCap="round";ctx.beginPath();ctx.moveTo(prev.x,prev.y);ctx.lineTo(q.x,q.y);ctx.stroke()}
+    prev=q;
+   }
+  }
+  let cycle=(Math.max(0,age-end)*.67+p.phase*.2)%(2.4+.5*Math.sin(p.phase)),burst=age<end?.62+.38*Math.sin(age*7+p.phase):ease(0,.32,cycle)*ease(2.4,.8,cycle);
+  let alpha=age<end?.88:p.end>=0?.30+.70*burst:ease(end+1.2,end,age);
+  let r=p.size*(age<end?.48:.18+.82*ease(0,.89,cycle));
+  if(p.end>=0&&age>=end)drawGlow(p.tint===icy?glowIce:glowWarm,point.x,point.y,r*2.8,alpha*.23);
+  glint(point.x,point.y,r,alpha,p.tint,p.phase,p.rays);
+ }
+}
+// Three-dimensional starburst directions. Yaw uses the exact cloud-tree angle.
+const crownRays=Array.from({length:21},(_,k)=>{
+ let a=k*TAU/13;
+ if(k<13)return {x:Math.cos(a),y:Math.sin(a),z:.14*Math.sin(k*2.1),len:k%3===0?1.18:.61+.19*Math.sin(k*3.71)};
+ let p=(k-13)*TAU/8;
+ return {x:.78*Math.cos(p),y:.53*Math.sin(p+.35),z:(k%2?1:-1)*.75,len:.76+.24*Math.sin(k*2.1)};
+});
+function crown(t,rot){
+ if(t<10.2)return;
+ let f=clamp((t-10.2)/2.6),fall=f*f,y=lerp(-ground/scale-140,-830,fall);
+ let impact=Math.max(0,t-CROWN_LAND),pulse=1+.18*Math.sin(impact*8)*Math.exp(-impact*2.4);
+ let brightness=ease(10.2,11.3,t)*(.92+.08*Math.sin(t*2.1)),r=108*pulse;
+ ctx.globalCompositeOperation="screen";
+ drawGlow(glowWarm,0,y,r*2.5,brightness*.88);
+ drawGlow(glowWhite,0,y,r*.99,brightness*.96);
+ for(let k=0;k<crownRays.length;k++){
+  let v=crownRays[k],x=v.x*Math.cos(rot)+v.z*Math.sin(rot),z=v.z*Math.cos(rot)-v.x*Math.sin(rot);
+  let yy=v.y+.116*z,angle=Math.atan2(yy,x),len=r*v.len*Math.hypot(x,yy),a=.73+.27*clamp((z+1)/2);
+  if(len<3)continue;
+  ctx.save();ctx.translate(0,y);ctx.rotate(angle);
+  let g=ctx.createLinearGradient(0,0,len,0);
+  g.addColorStop(0,rgba([255,255,247],.98));g.addColorStop(.24,rgba([255,243,205],.95*a));g.addColorStop(.70,rgba([255,227,170],.42*a));g.addColorStop(1,rgba([255,224,160],0));
+  ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(0,-4.2);ctx.quadraticCurveTo(len*.32,-1.9,len,0);ctx.quadraticCurveTo(len*.3,1.9,0,4.2);ctx.fill();ctx.restore();
+ }
+ drawGlow(glowWhite,0,y,20,1);ctx.globalCompositeOperation="source-over";
+}
+function driftingOrbs(t){
+ let a=ease(13,27,t),fw=worldW/2,offset=(w/2-cx)/scale,top=-ground/scale,span=worldH+100;
+ for(let p of fallBalls){let x=offset+(p.x*2-1)*fw+22*Math.sin(t*.39+p.phase),y=top+((p.y*span+(t-13)*p.speed+span*10)%span),r=2+5*p.depth;
+  let m=a*(.18+.62*p.depth)*ease(120,-40,y);
+  if(Math.abs(x)<280&&y>-760)m*=.32;drawGlow(glows[p.hue],x,y,r*3.5,m);drawGlow(glowWhite,x,y,r*.8,m*.54)}
+}
+function optics(t,rot){
+ let f=ease(ROTATION_START+2,ROTATION_START+13,t);if(f<=0)return;
+ let fw=worldW/2;
+ ctx.globalCompositeOperation="screen";
+ for(let i=0;i<lens.length;i++){let p=lens[i],a=p.a+rot,x=Math.sin(a)*p.rad*(.85+.15*fw/430),y=p.y+103*Math.sin(a*2+p.phase);let alpha=f*p.alpha*ease(-.4,.72,Math.cos(a))*(.18+.82*ease(150,370,Math.abs(x)))*(.68+.32*Math.sin(t*.56+p.phase));
+  if(w/h>1.2 && cx+x*scale>w*.60 && Math.abs(ground+y*scale-h*.5)<h*.23)alpha*=.45;
+  if(alpha<.005)continue;ctx.save();ctx.translate(x,y);ctx.rotate(p.tilt+.12*rot);ctx.globalAlpha=clamp(alpha);ctx.drawImage(bokehSprites[i],-p.r,-p.r*p.ratio,p.r*2,p.r*p.ratio*2);ctx.restore();
+ }
+ ctx.globalAlpha=1;ctx.globalCompositeOperation="source-over";
+}
+function render(t){
+ layout(t);let a=Math.max(0,t-ROTATION_START),rot=.173*(a<2.4?a*a/4.8:a-1.2);
+ bg(t);if(t===0)return;
+ snowField(t);sky(t);driftingOrbs(t);
+ let balls=setup(t,rot);drawClouds(balls,t);
+ ctx.globalCompositeOperation="screen";
+ starSparks(t,rot,balls);
+ ctx.globalCompositeOperation="source-over";crown(t,rot);
+ snowField(t,true);optics(t,rot);
+}
+function loop(now){
+ let t=manual===null?(playing?(now-startedAt)/1000:0):manual;
+ if(!hasFrame||((playing||manual!==null)&&now-lastFrame>= (cloudGPU? 15:30))){render(t);lastFrame=now;hasFrame=true;}
+ raf=requestAnimationFrame(loop);
+}
+raf=requestAnimationFrame(loop);
+// Local diagnostics / art direction. The public interface remains a single start screen.
+window.cloudNoel={seek(t){manual=Math.max(0,t);playing=true;startBtn.classList.add("hidden");render(manual);},resume(){startedAt=performance.now()-1000*(manual||0);manual=null;playing=true;},reset(){playing=false;manual=null;hasFrame=false;startBtn.classList.remove("hidden");}};
+</script>
+</body>
+</html>
